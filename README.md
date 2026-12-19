@@ -2,7 +2,7 @@
   <img src="assets/customer-churn-banner.gif" alt="Customer Churn Analysis animated banner" width="100%">
 </div>
 
-# Customer Churn Analysis
+# Brodcasting Service provider Customer Churn Analysis
 
 An end-to-end customer retention project that combines SQL data preparation, a Random Forest churn model, and an interactive Power BI dashboard. The repository is designed to answer **who is leaving, why they are leaving, and which customers may need attention next**.
 
