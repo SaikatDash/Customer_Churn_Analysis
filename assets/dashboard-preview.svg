@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#09111f"/>
+  <rect x="24" y="24" width="1152" height="627" rx="18" fill="#111b2e" stroke="#263750"/>
+  <text x="58" y="72" fill="#f8fafc" font-family="Arial,sans-serif" font-size="28" font-weight="700">Customer Churn Overview</text>
+  <text x="58" y="98" fill="#93a4bb" font-family="Arial,sans-serif" font-size="15">SAMPLE VISUALIZATION — replace with final Power BI screenshot</text>
+
+  <g font-family="Arial,sans-serif">
+    <rect x="58" y="124" width="250" height="106" rx="12" fill="#17243a"/>
+    <text x="82" y="158" fill="#93a4bb" font-size="16">Total Customers</text>
+    <text x="82" y="205" fill="#f8fafc" font-size="38" font-weight="700">6,418</text>
+
+    <rect x="324" y="124" width="250" height="106" rx="12" fill="#17243a"/>
+    <text x="348" y="158" fill="#93a4bb" font-size="16">Churned</text>
+    <text x="348" y="205" fill="#fb7185" font-size="38" font-weight="700">1,732</text>
+
+    <rect x="590" y="124" width="250" height="106" rx="12" fill="#17243a"/>
+    <text x="614" y="158" fill="#93a4bb" font-size="16">Churn Rate</text>
+    <text x="614" y="205" fill="#f59e0b" font-size="38" font-weight="700">27.0%</text>
+
+    <rect x="856" y="124" width="320" height="106" rx="12" fill="#17243a"/>
+    <text x="880" y="158" fill="#93a4bb" font-size="16">Predicted Churners</text>
+    <text x="880" y="205" fill="#60a5fa" font-size="38" font-weight="700">—</text>
+
+    <rect x="58" y="252" width="526" height="350" rx="12" fill="#17243a"/>
+    <text x="82" y="290" fill="#dbeafe" font-size="17" font-weight="700">Customer Status</text>
+    <rect x="82" y="316" width="400" height="34" rx="17" fill="#263750"/>
+    <rect x="82" y="316" width="266" height="34" rx="17" fill="#34d399"/>
+    <text x="92" y="339" fill="#09111f" font-size="14" font-weight="700">Stayed 66.6%</text>
+    <rect x="82" y="374" width="400" height="34" rx="17" fill="#263750"/>
+    <rect x="82" y="374" width="108" height="34" rx="17" fill="#fb7185"/>
+    <text x="92" y="397" fill="#09111f" font-size="14" font-weight="700">Churned 27.0%</text>
+    <rect x="82" y="432" width="400" height="34" rx="17" fill="#263750"/>
+    <rect x="82" y="432" width="22" height="34" rx="17" fill="#60a5fa"/>
+    <text x="92" y="455" fill="#09111f" font-size="14" font-weight="700">Joined 6.4%</text>
+
+    <text x="82" y="520" fill="#93a4bb" font-size="14">Contract mix</text>
+    <rect x="82" y="542" width="400" height="18" rx="9" fill="#263750"/>
+    <rect x="82" y="542" width="205" height="18" rx="9" fill="#60a5fa"/>
+    <rect x="287" y="542" width="108" height="18" fill="#34d399"/>
+    <rect x="395" y="542" width="87" height="18" rx="9" fill="#f59e0b"/>
+
+    <rect x="608" y="252" width="568" height="350" rx="12" fill="#17243a"/>
+    <text x="632" y="290" fill="#dbeafe" font-size="17" font-weight="700">Churn by contract</text>
+    <line x1="632" y1="544" x2="1138" y2="544" stroke="#3b4b62" stroke-width="2"/>
+    <line x1="632" y1="500" x2="1138" y2="500" stroke="#263750" stroke-width="1"/>
+    <line x1="632" y1="456" x2="1138" y2="456" stroke="#263750" stroke-width="1"/>
+    <line x1="632" y1="412" x2="1138" y2="412" stroke="#263750" stroke-width="1"/>
+    <line x1="632" y1="368" x2="1138" y2="368" stroke="#263750" stroke-width="1"/>
+    <rect x="690" y="386" width="82" height="158" rx="8" fill="#60a5fa"/>
+    <rect x="850" y="472" width="82" height="72" rx="8" fill="#34d399"/>
+    <rect x="1010" y="508" width="82" height="36" rx="8" fill="#f59e0b"/>
+    <text x="686" y="566" fill="#93a4bb" font-size="13">Month-to-month</text>
+    <text x="866" y="566" fill="#93a4bb" font-size="13">One year</text>
+    <text x="1022" y="566" fill="#93a4bb" font-size="13">Two year</text>
+  </g>
+</svg>
